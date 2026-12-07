@@ -11,3 +11,4 @@ Path scheme: `<site>/YYYY-MM-DD-<id>.cpp`. LeetCode uses the problem slug, Codef
 | Date | Site | Problem | Difficulty | Approach | Solution |
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-06 | LeetCode | [Count Unique Characters of All Substrings of a Given String](https://leetcode.com/problems/count-unique-characters-of-all-substrings-of-a-given-string/) | Hard | For each occurrence of a character, add (i - previous) * (next - i) so it counts only in substrings where it appears once. | [source](leetcode/2026-12-06-count-unique-characters-of-all-substrings-of-a-given-string.cpp) |
+| 2026-12-06 | Codeforces | [Strange Function](https://codeforces.com/problemset/problem/1542/C) | 1600 | f(i) is the least integer that does not divide i, so the sum is n plus n/lcm(1..k) over increasing k until the lcm exceeds n, taken mod 1e9+7. | [source](codeforces/2026-12-06-1542C-strange-function.cpp) |
