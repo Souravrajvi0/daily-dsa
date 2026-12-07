@@ -1,14 +1,29 @@
-# daily-dsa
+# DSA Tracker
 
-Daily C++ practice on LeetCode, Codeforces, and CodeChef.
+Pasting my daily DSA solutions on GitHub, one problem a day from each of LeetCode, Codeforces and CodeChef, all in C++.
 
-Profiles: [LeetCode](https://leetcode.com/souravrajvi0) · [Codeforces](https://codeforces.com/profile/paperbackdreamsss) · [CodeChef](https://www.codechef.com/users/valve_deer_18) · [X](https://x.com/sourav_rajvi)
+<p>
+  <a href="https://leetcode.com/souravrajvi0"><img src="https://img.shields.io/badge/LeetCode-souravrajvi0-FFA116?logo=leetcode&logoColor=white" alt="LeetCode"></a>
+  <a href="https://codeforces.com/profile/paperbackdreamsss"><img src="https://img.shields.io/badge/Codeforces-paperbackdreamsss-1F8ACB?logo=codeforces&logoColor=white" alt="Codeforces"></a>
+  <a href="https://www.codechef.com/users/valve_deer_18"><img src="https://img.shields.io/badge/CodeChef-valve__deer__18-5B4638?logo=codechef&logoColor=white" alt="CodeChef"></a>
+  <a href="https://x.com/sourav_rajvi"><img src="https://img.shields.io/badge/X-@sourav__rajvi-000000?logo=x&logoColor=white" alt="X"></a>
+</p>
 
-Path scheme: `<site>/YYYY-MM-DD-<id>.cpp`. LeetCode uses the problem slug, Codeforces uses `<contestId><index>-<slug>`, and CodeChef uses the problem code.
+## Layout
 
-## Solutions
+```
+leetcode/     one file per day: YYYY-MM-DD-<problem-slug>.cpp
+codeforces/   one file per day: YYYY-MM-DD-<contestId><index>-<name>.cpp
+codechef/     one file per day: YYYY-MM-DD-<PROBLEMCODE>.cpp
+```
 
-| Date | Site | Problem | Difficulty | Approach | Solution |
+Each file opens with the problem name, its link and a one-line idea, followed by the solution.
+
+## Log
+
+Newest entries are at the bottom.
+
+| Date | Site | Problem | Difficulty | Idea | Code |
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-06 | LeetCode | [Count Unique Characters of All Substrings of a Given String](https://leetcode.com/problems/count-unique-characters-of-all-substrings-of-a-given-string/) | Hard | For each occurrence of a character, add (i - previous) * (next - i) so it counts only in substrings where it appears once. | [source](leetcode/2026-12-06-count-unique-characters-of-all-substrings-of-a-given-string.cpp) |
 | 2026-12-06 | Codeforces | [Strange Function](https://codeforces.com/problemset/problem/1542/C) | 1600 | f(i) is the least integer that does not divide i, so the sum is n plus n/lcm(1..k) over increasing k until the lcm exceeds n, taken mod 1e9+7. | [source](codeforces/2026-12-06-1542C-strange-function.cpp) |
