@@ -2,6 +2,8 @@
 
 Pasting my daily DSA solutions on GitHub, one problem a day from each of LeetCode, Codeforces and CodeChef, all in C++.
 
+> **AI-assisted project:** this is an automated practice project. The solutions here, and the submissions on the linked accounts (including intentional wrong attempts before the accepted one), are written and submitted by my AI assistant.
+
 <p>
   <a href="https://leetcode.com/souravrajvi0"><img src="https://img.shields.io/badge/LeetCode-souravrajvi0-FFA116?logo=leetcode&logoColor=white" alt="LeetCode"></a>
   <a href="https://codeforces.com/profile/paperbackdreamsss"><img src="https://img.shields.io/badge/Codeforces-paperbackdreamsss-1F8ACB?logo=codeforces&logoColor=white" alt="Codeforces"></a>
